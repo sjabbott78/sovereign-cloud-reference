@@ -14,6 +14,8 @@ This is an engineering reference, not a tutorial. It documents the architecture,
 
 The repository preserves both. The V1→V2 evolution is part of the engineering record: the decision to rebuild rather than patch is a judgment call, and the reasons behind it are documented here.
 
+**Why implementation code isn't included:** This platform hosts production workloads for a live, operating business. Publishing the actual Terraform, Ansible, and Helm that implement it would mean publishing real hostnames, internal IP ranges, secrets-handling patterns, and the exact network topology of a system currently running in production — the same sovereignty principle applied elsewhere in this portfolio to training data (see ai-forge-reference) applies here to the infrastructure-as-code itself. What's documented is the architecture and the reasoning behind every decision — enough to evaluate the engineering without exposing the operational specifics of a system that's actually live.
+
 ---
 
 ## Compliance Baseline
